@@ -1,15 +1,15 @@
 // Article 3 : ce qu'il faut demander avant de payer un abonnement IPTV.
 export const postFrais = {
   slug: 'frais-caches-abonnement-iptv',
-  title: 'Osiris IPTV : frais cachés abonnement IPTV, les 7 postes',
+  title: 'Frais cachés d’un abonnement IPTV : 7 postes – Osiris IPTV',
   h1: 'Frais cachés d’un abonnement IPTV : ce qu’il faut demander avant de payer',
   description: 'Osiris IPTV liste les frais cachés d’un abonnement IPTV : lecteur payant, écrans, débit, matériel et remboursement, avec les questions à poser avant de payer.',
   published: '2026-12-21',
   updated: '2026-12-21',
-  keyword: 'frais cachés abonnement IPTV',
+  keyword: 'frais cachés d’un abonnement IPTV',
   lead: 'Les frais cachés d’un abonnement IPTV sont rarement des prélèvements surprises : ce sont des coûts qu’on n’avait pas comptés, comme le lecteur d’application, l’écran supplémentaire, le matériel ou le forfait de données. Cette liste de contrôle les nomme, avec la question à poser au vendeur et la réponse chez Osiris IPTV quand elle est confirmée.',
   blocks: [
-    { t: 'h2', x: 'La réponse courte : sept postes à vérifier' },
+    { t: 'h2', x: 'Les frais cachés d’un abonnement IPTV : sept postes à vérifier' },
     { t: 'p', x: 'Un prix affiché n’est pas toujours un prix complet. Pour savoir ce que coûte vraiment un abonnement IPTV, passez en revue sept postes : le lecteur, le nombre d’écrans, la durée, le matériel, la connexion, l’essai et le remboursement. Pour chacun, la question est simple et la réponse doit être écrite.' },
     { t: 'table', caption: 'Poste, question à poser et réponse chez Osiris IPTV', head: ['Poste', 'Question à poser', 'Chez Osiris IPTV'], rows: [
       ['Lecteur d’application', 'Le lecteur est-il inclus, ou payant à part ?', 'Le lecteur est une application séparée : son prix, s’il existe, est fixé par son éditeur et n’est pas inclus'],
@@ -23,7 +23,7 @@ export const postFrais = {
 
     { t: 'h2', x: 'Le lecteur d’application : le coût le plus souvent oublié' },
     { t: 'p', x: 'Un abonnement IPTV donne accès à un contenu ; il faut ensuite une application pour le lire. Beaucoup de lecteurs sont gratuits, certains sont payants à l’achat ou en abonnement. Ce prix est fixé par leur éditeur, pas par le vendeur du service.' },
-    { t: 'p', x: 'Le conseil est de commencer par un lecteur gratuit. Si les fonctions vous manquent (favoris, guide des programmes, sauvegarde), alors seulement, comparez deux lecteurs payants. Les guides par appareil, comme [installer IPTV sur Android TV](/installation/installer-iptv-android-tv/), indiquent quels critères regarder dans la fiche de l’application.' },
+    { t: 'p', x: 'Le conseil est de commencer par un lecteur gratuit. Si les fonctions vous manquent (favoris, guide des programmes, sauvegarde), alors seulement, comparez deux lecteurs payants. Les guides par appareil, comme [installer IPTV sur Android TV avec le Play Store](/installation/installer-iptv-android-tv/), indiquent quels critères regarder dans la fiche de l’application.' },
 
     { t: 'h2', x: 'Les écrans : payer pour le nombre qui lit ensemble' },
     { t: 'p', x: 'Un abonnement se calcule par écran qui lit en même temps. Une formule trop petite vous oblige à choisir qui regarde ce soir ; une formule trop grande vous fait payer des écrans qui ne servent jamais. Pour choisir, comptez les écrans qui lisent ensemble un soir ordinaire, pas les téléviseurs que vous possédez.' },
@@ -38,7 +38,7 @@ export const postFrais = {
     ] },
 
     { t: 'h2', x: 'Le matériel : une clé HDMI plutôt qu’un téléviseur neuf' },
-    { t: 'p', x: 'Un téléviseur récent lit presque toujours un lecteur IPTV. Un modèle ancien n’en a pas, et la solution la moins chère est une clé ou une box branchée en HDMI, que vous pouvez aussi emmener en voyage. La liste des [appareils compatibles](/appareils/) indique le type de connexion de chaque famille d’appareils avant que vous ne payiez.' },
+    { t: 'p', x: 'Un téléviseur récent lit presque toujours un lecteur IPTV. Un modèle ancien n’en a pas, et la solution la moins chère est une clé ou une box branchée en HDMI, que vous pouvez aussi emmener en voyage. La liste des [appareils compatibles avec l’IPTV](/appareils/) indique le type de connexion de chaque famille d’appareils avant que vous ne payiez.' },
 
     { t: 'h2', x: 'La connexion : le coût invisible de la fluidité' },
     { t: 'p', x: 'Les saccades viennent rarement de la chaîne et souvent du réseau de la maison. En Full HD, comptez de l’ordre de 8 Mbit/s par écran ; en 4K, davantage. Avec trois écrans en 4K le soir, une connexion modeste ne suffit pas, et le remède est parfois un câble Ethernet plutôt qu’un forfait plus cher.' },
@@ -84,5 +84,6 @@ export const postFrais = {
       { q: 'Faut-il un forfait internet particulier ?', a: 'Non, mais le débit compte : environ 8 Mbit/s par écran en Full HD, davantage en 4K.' },
       { q: 'Comment éviter de payer un lecteur inutile ?', a: 'Commencez par un lecteur gratuit et n’en changez que s’il manque une fonction dont vous avez besoin.' },
     ] },
+    { t: 'p', x: 'Les frais cachés d’un abonnement IPTV se repèrent avant de payer, par écrit : lecteur, écrans, débit, matériel et remboursement.' },
   ],
 };

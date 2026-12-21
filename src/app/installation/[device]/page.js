@@ -46,19 +46,19 @@ export default async function GuidePage({ params }) {
         <ul className="os-list">{g.need.map((n, i) => <li key={i}>{rich(n)}</li>)}</ul>
       </Section>
       <Section alt narrow>
-        <h2>Les étapes, avec le nom des menus</h2>
+        <h2>{g.stepsH2}</h2>
         <Steps items={g.steps} />
       </Section>
       <Section narrow>
         <h2>Si une étape bloque</h2>
         <p>Repérez le numéro de l’étape où vous êtes arrêté. Chaque ligne donne le symptôme et le remède qui marche le plus souvent.</p>
-        <Table head={['Étape', 'Ce que vous voyez', 'Que faire']} rows={g.fails} caption={`Remèdes pour ${g.device}`} />
+        <Table head={['Étape', 'Ce que vous voyez', 'Que faire']} rows={g.fails} caption={g.captionKw} />
         <h2>Pour aller plus loin</h2>
         <p>{rich(g.related)}</p>
       </Section>
       <CtaBand
         title={`Un coup de main pour ${g.device} ?`}
-        text="Envoyez-nous le modèle et l’étape atteinte. Nous répondons sur WhatsApp à toute heure."
+        text={`${g.closing} Envoyez-nous le modèle et l’étape atteinte : nous répondons sur WhatsApp à toute heure.`}
         waText={`Bonjour Osiris IPTV, j’ai besoin d’aide pour installer l’IPTV sur ${g.device}. Je suis bloqué à l’étape : `}
         waLabel="Demander de l’aide"
       />

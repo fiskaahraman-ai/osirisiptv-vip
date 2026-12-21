@@ -19,7 +19,7 @@ export const images = [
 ];
 
 export const imageAlt = {
-  foyer: 'Un couple vu de dos sur un canapé moutarde regarde un grand écran dans un salon en briques',
+  foyer: 'Un couple vu de dos, sur un canapé moutarde, regarde son abonnement IPTV sur un grand écran dans un salon en briques',
   'tuile-1': 'Ballon de football posé près du but sur un terrain éclairé la nuit',
   'tuile-2': 'Salle de cinéma vide aux fauteuils rouges face à un grand écran',
   'tuile-3': 'Détail d\u2019un vieux projecteur de cinéma avec sa bobine de pellicule',

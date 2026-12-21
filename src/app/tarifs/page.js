@@ -1,3 +1,4 @@
+import Img from '@/components/Img';
 import PricingCards from '@/components/PricingCards';
 import Calculator from '@/components/Calculator';
 import JsonLd from '@/components/JsonLd';
@@ -30,10 +31,13 @@ export default function PricingPage() {
       <JsonLd data={data} />
       <PageHead
         crumbs={crumbs}
-        h1="Abonnement IPTV : les prix de 3, 6 et 12 mois pour 1, 2 ou 3 écrans"
+        h1="Prix de l’abonnement IPTV : 3, 6 ou 12 mois, pour 1, 2 ou 3 écrans"
         lead="Chez Osiris IPTV, le prix de l’abonnement IPTV commence à 29,99 € pour 3 mois sur un écran et descend à 5,00 € par mois sur 12 mois. Toutes les formules ont les mêmes 40 000+ chaînes et 200 000+ films et séries en 4K ; seuls la durée et le nombre d’écrans changent. Les prix sont en euros."
       />
       <Section>
+        <figure className="os-top-photo">
+          <Img name="tuile-2" alt="Salle de cinéma aux fauteuils rouges, repère pour comparer le prix de l’abonnement IPTV" sizes="(max-width: 640px) 120px, 160px" />
+        </figure>
         <SectionHead title="Combien d’écrans lisent en même temps chez vous ?" intro="Changez le nombre d’écrans au-dessus des cartes et les prix se mettent à jour. Deux écrans coûtent 1,6 fois le prix d’un écran ; trois écrans coûtent deux fois le prix d’un écran." />
         <PricingCards idPrefix="formules" />
       </Section>
@@ -43,15 +47,15 @@ export default function PricingPage() {
       </Section>
       <Section>
         <div className="os-prose os-narrow">
-          <h2>Ce que coûte un mois selon la formule</h2>
+          <h2>Le prix de l’abonnement IPTV ramené au mois</h2>
           <p>Les mêmes prix ramenés au mois, pour comparer les durées et les nombres d’écrans sans calculette.</p>
           <Table caption="Équivalent mensuel, en euros par mois" head={['Formule', '1 écran', '2 écrans', '3 écrans']} rows={perMonthRows} />
           <h2>Avant de commander</h2>
           <ul className="os-list">
             <li>{rich('Vous ne savez pas encore si le contenu vous convient ? [Demander un essai gratuit](/essai-gratuit/) sur WhatsApp, sans payer.')}</li>
-            <li>{rich('Comptez les écrans qui lisent ensemble, pas les téléviseurs que vous possédez : [ce qu’il faut vérifier chez soi](/blog/frais-caches-abonnement-iptv/).')}</li>
-            <li>{rich('Voyez ce que votre pile d’abonnements coûte sur un an dans [le coût sur un an des abonnements cumulés](/blog/cout-abonnements-streaming-par-an/).')}</li>
-            <li>{rich('Vérifiez que votre téléviseur est pris en charge dans les [appareils compatibles](/appareils/), puis installez avec les [guides d’installation par appareil](/installation/).')}</li>
+            <li>{rich('Comptez les écrans qui lisent ensemble, pas les téléviseurs que vous possédez : [les frais cachés d’un abonnement IPTV à vérifier avant de payer](/blog/frais-caches-abonnement-iptv/).')}</li>
+            <li>{rich('Voyez ce que votre pile d’abonnements coûte sur un an dans [le coût de vos abonnements streaming sur un an](/blog/cout-abonnements-streaming-par-an/).')}</li>
+            <li>{rich('Vérifiez que votre téléviseur est pris en charge dans les [appareils compatibles](/appareils/), puis installez avec les [guides pour installer IPTV par appareil](/installation/).')}</li>
             <li>{rich('Sachez ce que vous obtenez : [ce que contient chaque formule](/fonctionnalites/) et la [liste des chaînes IPTV](/chaines/).')}</li>
           </ul>
           <h2>Remboursement</h2>
@@ -61,7 +65,7 @@ export default function PricingPage() {
       </Section>
       <CtaBand
         title="Prêt à commander ?"
-        text="Le bouton de commande d’une formule ouvre WhatsApp avec votre choix déjà écrit. L’assistance répond à toute heure."
+        text="Le bouton de commande d’une formule ouvre WhatsApp avec votre choix déjà écrit : le prix de l’abonnement IPTV affiché sur la carte est celui de la commande. L’assistance répond à toute heure."
         waText="Bonjour Osiris IPTV, j’ai une question sur les formules : "
         waLabel="Poser une question avant de commander"
         href="/essai-gratuit/"

@@ -1,15 +1,15 @@
 // Article 1 : le coût réel des abonnements cumulés. Les montants des exemples sont fictifs et le disent.
 export const postCout = {
   slug: 'cout-abonnements-streaming-par-an',
-  title: 'Osiris IPTV : coût abonnements streaming, le total annuel',
+  title: 'Coût des abonnements streaming : le vrai total – Osiris IPTV',
   h1: 'Coût des abonnements streaming : ce que vous payez vraiment en un an',
-  description: 'Osiris IPTV explique comment calculer le coût de vos abonnements streaming et TV sur 12 mois, avec un tableau et les oublis qui font grimper le total.',
+  description: 'Osiris IPTV explique comment calculer le coût des abonnements streaming et TV sur 12 mois, avec un tableau et les oublis qui font grimper le total.',
   published: '2026-12-21',
   updated: '2026-12-21',
-  keyword: 'coût abonnements streaming',
+  keyword: 'coût des abonnements streaming',
   lead: 'Le coût des abonnements streaming se calcule en additionnant tous les montants mensuels puis en multipliant par douze, sans oublier les options, la location de box et les hausses de prix. Beaucoup de foyers découvrent un total annuel bien plus élevé que le chiffre qu’ils avaient en tête. Voici une méthode en quinze minutes, avec un tableau à remplir.',
   blocks: [
-    { t: 'h2', x: 'La réponse courte : mensuel multiplié par douze, plus ce qu’on oublie' },
+    { t: 'h2', x: 'Le coût des abonnements streaming en une ligne : mensuel multiplié par douze' },
     { t: 'p', x: 'Le calcul de base tient en une ligne : la somme de vos abonnements mensuels, multipliée par douze. Ce qui fausse l’estimation, ce sont les lignes qu’on ne pense pas à compter : une option ajoutée un soir de match, une location de décodeur, un service pris en essai gratuit et devenu payant sans qu’on s’en aperçoive. Ces lignes ne pèsent chacune que quelques euros, mais elles se répètent douze fois.' },
     { t: 'p', x: 'Prenons un exemple, avec des montants fictifs que vous remplacerez par les vôtres. Une plateforme de films à 14,00 € par mois, une plateforme de séries à 9,50 €, un bouquet sport à 12,99 € et une option de la box à 7,00 € donnent 43,49 € par mois. Sur un an, cela fait 521,88 €. Ce chiffre surprend presque toujours, parce qu’on pense en mensualités et qu’on paie en années.' },
     { t: 'note', x: 'Les montants de cet article sont des exemples inventés pour montrer le calcul. Nous ne citons aucun prix réel d’un service : saisissez les vôtres, lus sur vos factures.' },
@@ -67,7 +67,7 @@ export const postCout = {
 
     { t: 'h2', x: 'La règle des trente jours pour décider' },
     { t: 'p', x: 'Pour chaque ligne du tableau, répondez à une question : l’avez-vous ouvert ces trente derniers jours ? Si la réponse est non, c’est un candidat à la suppression. Si la réponse est oui, demandez-vous si un autre service couvre le même usage. Les services que vous ouvrez chaque semaine et qui n’ont pas d’équivalent sont ceux à garder.' },
-    { t: 'p', x: 'Pour ne rien perdre en changeant, suivez l’ordre décrit dans [résilier dans le bon ordre](/blog/resilier-abonnement-tv-sans-rien-perdre/) : tester d’abord, résilier en dernier, noter les dates. Un changement mené dans ce sens ne laisse aucun trou dans les programmes.' },
+    { t: 'p', x: 'Pour ne rien perdre en changeant, suivez l’ordre décrit dans [résilier un abonnement TV dans le bon ordre](/blog/resilier-abonnement-tv-sans-rien-perdre/) : tester d’abord, résilier en dernier, noter les dates. Un changement mené dans ce sens ne laisse aucun trou dans les programmes.' },
 
     { t: 'h2', x: 'Un foyer à plusieurs écrans paie souvent plus qu’il ne croit' },
     { t: 'p', x: 'Le tableau compte des services, pas des personnes. Or, dans un foyer de quatre personnes, deux services sur trois ont leur propre profil ou leur propre formule : une formule « plusieurs écrans » coûte plus cher qu’une formule solo, et l’écart est invisible tant qu’on ne le lit pas sur la facture. Notez dans une colonne supplémentaire le nombre d’écrans que chaque service permet de faire lire en même temps, et celui que vous utilisez vraiment un soir ordinaire.' },
@@ -86,5 +86,6 @@ export const postCout = {
       { q: 'Les prélèvements annuels entrent-ils dans le calcul ?', a: 'Oui. Divisez le montant annuel par douze pour obtenir un équivalent mensuel, puis intégrez-le au tableau.' },
       { q: 'Combien de temps faut-il pour faire l’inventaire ?', a: 'Environ un quart d’heure si vous avez sous la main votre relevé bancaire et l’écran d’abonnements de votre téléphone.' },
     ] },
+    { t: 'p', x: 'Le coût des abonnements streaming n’est une surprise que tant qu’on ne l’a pas écrit : un quart d’heure, un tableau, et vous savez ce que vous payez sur un an.' },
   ],
 };

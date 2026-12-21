@@ -3,28 +3,28 @@
 import { guides } from './guides.js';
 
 const hubLink = {
-  firestick: 'installation sur Firestick et Fire TV',
-  'android-tv': 'installation sur Android TV et Google TV',
-  'samsung-tv': 'installation sur Samsung Smart TV',
-  'lg-tv': 'installation sur LG webOS',
-  'apple-tv': 'installation sur Apple TV',
-  'mag-box': 'installation sur box MAG',
-  iphone: 'installation sur iPhone et iPad',
-  'android-phone': 'installation sur téléphone et tablette Android',
-  'windows-pc': 'installation sur PC Windows',
-  mac: 'installation sur Mac',
+  firestick: 'installation d’IPTV sur Firestick et Fire TV',
+  'android-tv': 'installation d’IPTV sur Android TV et Google TV',
+  'samsung-tv': 'installation d’IPTV sur Samsung Smart TV',
+  'lg-tv': 'installation d’IPTV sur LG TV (webOS)',
+  'apple-tv': 'installation d’IPTV sur Apple TV (tvOS)',
+  'mag-box': 'installation d’IPTV sur box MAG',
+  iphone: 'installation d’IPTV sur iPhone et iPad',
+  'android-phone': 'installation d’IPTV sur téléphone et tablette Android',
+  'windows-pc': 'installation d’IPTV sur PC Windows',
+  mac: 'installation d’IPTV sur Mac et macOS',
 };
 const cellLink = {
-  firestick: 'étapes Firestick',
-  'android-tv': 'étapes Android TV',
-  'samsung-tv': 'étapes Samsung',
-  'lg-tv': 'étapes LG',
-  'apple-tv': 'étapes Apple TV',
-  'mag-box': 'étapes box MAG',
-  iphone: 'étapes iPhone',
-  'android-phone': 'étapes Android mobile',
-  'windows-pc': 'étapes Windows',
-  mac: 'étapes Mac',
+  firestick: 'installer IPTV sur Firestick',
+  'android-tv': 'installer IPTV sur Android TV',
+  'samsung-tv': 'installer IPTV sur Samsung TV',
+  'lg-tv': 'installer IPTV sur LG TV',
+  'apple-tv': 'installer IPTV sur Apple TV',
+  'mag-box': 'installer IPTV sur box MAG',
+  iphone: 'installer IPTV sur iPhone',
+  'android-phone': 'IPTV sur téléphone Android',
+  'windows-pc': 'installer IPTV sur PC Windows',
+  mac: 'installer IPTV sur Mac',
 };
 const gp = (g) => `/installation/${g.slug}/`;
 
@@ -37,7 +37,7 @@ export const pages = {
     sections: [
       {
         blocks: [
-          { t: 'h2', x: 'Comment les 40 000+ chaînes sont rangées' },
+          { t: 'h2', x: 'Comment les chaînes IPTV sont rangées en six groupes' },
           { t: 'p', x: 'Dans le lecteur, chaque chaîne se trouve dans l’un des groupes ci-dessous. Le total de 40 000+ comprend des chaînes en de nombreuses langues : une grande partie ne vous servira pas, et c’est normal. Les favoris existent pour cela.' },
           {
             t: 'cards', cols: 3,
@@ -68,7 +68,8 @@ export const pages = {
           },
           { t: 'h2', x: 'Vérifier une chaîne avant de vous engager' },
           { t: 'p', x: 'Aucune liste de noms ne remplace un test sur votre écran. Pendant l’[essai gratuit sur WhatsApp](/essai-gratuit/), cherchez les cinq chaînes ou compétitions qui motivent votre achat, un jour de diffusion réel. Si l’une manque, dites-le nous avant de choisir une durée.' },
-          { t: 'p', x: 'Les chaînes se lisent dans la qualité du flux d’origine : de la SD au Full HD, et en 4K quand le flux le propose. Un écran 4K n’améliore pas une chaîne diffusée en SD.' },
+          { t: 'p', x: 'Les chaînes IPTV se lisent dans la qualité du flux d’origine : de la SD au Full HD, et en 4K quand le flux le propose. Un écran 4K n’améliore pas une chaîne diffusée en SD.' },
+          { t: 'p', x: 'Chaque formule donne accès à toutes ces chaînes IPTV, dès 5,00 € par mois sur 12 mois. Les [tarifs de 3 à 12 mois](/tarifs/) détaillent les durées.' },
           { t: 'h2', x: 'Et les films et séries à la demande' },
           { t: 'p', x: 'La bibliothèque compte plus de 200 000 films et séries, rangés par genre et par année. Chaque titre se lance quand vous voulez, sans grille horaire. Le détail des fonctions figure dans le tableau d’[IPTV 4K et guide des programmes](/fonctionnalites/).' },
         ],
@@ -85,13 +86,13 @@ export const pages = {
   fonctionnalites: {
     meta: 'features',
     h1: 'IPTV 4K, guide des programmes et trois écrans : ce que contient chaque formule',
-    lead: 'Toutes les formules d’Osiris IPTV partagent les mêmes chaînes, le même catalogue et les mêmes fonctions. Seuls la durée et le nombre d’écrans changent. Ce tableau liste ce qui est inclus, sans option cachée à payer en plus.',
+    lead: 'Toutes les formules d’Osiris IPTV offrent la même IPTV 4K (quand la source existe), le même catalogue et les mêmes fonctions. Seuls la durée et le nombre d’écrans changent, à partir de 5,00 € par mois sur 12 mois. Ce tableau liste ce qui est inclus, sans option cachée à payer en plus.',
     crumbs: [{ label: 'Accueil', href: '/' }, { label: 'Fonctionnalités', href: '/fonctionnalites/' }],
     sections: [
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Inclus dans toutes les formules' },
+          { t: 'h2', x: 'L’IPTV 4K et le reste : inclus dans toutes les formules' },
           {
             t: 'table', caption: 'Fonction, contenu et ce que cela change pour vous',
             head: ['Fonction', 'Ce que vous obtenez', 'Ce que cela change'],
@@ -109,7 +110,7 @@ export const pages = {
             ],
           },
           { t: 'h2', x: 'Ce qui dépend de vous' },
-          { t: 'p', x: 'La qualité réelle dépend de votre connexion et de votre appareil. En Full HD, comptez de l’ordre de 8 Mbit/s par écran ; en 4K, plus. Le guide sur [ce qu’il faut vérifier chez soi](/blog/frais-caches-abonnement-iptv/) détaille la connexion, et la page des [appareils compatibles](/appareils/) liste les systèmes pris en charge.' },
+          { t: 'p', x: 'Pour profiter de l’IPTV 4K, il faut un écran 4K, une chaîne ou un film proposé en 4K et une connexion assez rapide. La qualité réelle dépend de votre connexion et de votre appareil. En Full HD, comptez de l’ordre de 8 Mbit/s par écran ; en 4K, plus. Le guide sur les [frais cachés d’un abonnement IPTV](/blog/frais-caches-abonnement-iptv/) détaille la connexion, et la page des [appareils compatibles](/appareils/) liste les systèmes pris en charge.' },
           { t: 'note', x: 'Un lecteur IPTV est une application séparée : certains sont gratuits, d’autres payants. Son prix, fixé par son éditeur, n’est pas inclus dans la formule.' },
           { t: 'h2', x: 'Comment lire le nombre d’écrans' },
           { t: 'p', x: 'Un écran correspond à une lecture en cours. Si deux téléviseurs lisent en même temps, il vous faut deux écrans. Le téléphone qui ne lit pas à ce moment-là n’en consomme pas. Les [formules de 3, 6 et 12 mois](/tarifs/) affichent chaque combinaison.' },
@@ -118,7 +119,7 @@ export const pages = {
     ],
     cta: {
       title: 'Voir si cela correspond à votre foyer',
-      text: 'Faites le total de vos abonnements, ou posez votre question à l’assistance.',
+      text: 'Testez l’IPTV 4K sur votre écran avec l’essai gratuit, faites le total de vos abonnements, ou posez votre question à l’assistance.',
       waText: 'Bonjour Osiris IPTV, j’ai une question sur les fonctions incluses : ',
       waLabel: 'Poser une question',
       href: '/essai-gratuit/', hrefLabel: 'Demander un essai',
@@ -127,21 +128,21 @@ export const pages = {
 
   appareils: {
     meta: 'devices',
-    h1: 'Appareils compatibles avec l’IPTV : de la clé Fire TV au Mac',
-    lead: 'Avant de commander, vérifiez que votre appareil prend en charge un lecteur IPTV. Le tableau ci-dessous donne, pour dix familles d’appareils, le type de connexion à utiliser et le guide d’installation qui correspond.',
+    h1: 'Appareils compatibles IPTV : de la clé Fire TV au Mac',
+    lead: 'Avant de commander, consultez la liste des appareils compatibles IPTV : un lecteur doit exister pour votre téléviseur ou votre box. Le tableau ci-dessous donne, pour dix familles d’appareils, le type de connexion à utiliser et le guide d’installation qui correspond.',
     crumbs: [{ label: 'Accueil', href: '/' }, { label: 'Appareils', href: '/appareils/' }],
     sections: [
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Compatibilité par appareil' },
+          { t: 'h2', x: 'Les appareils compatibles IPTV, famille par famille' },
           {
             t: 'table', caption: 'Appareil, type de connexion et guide',
             head: ['Appareil', 'Connexion', 'Guide'],
             rows: guides.map((g) => [g.device, g.login, `[${cellLink[g.key]}](${gp(g)})`]),
           },
           { t: 'h2', x: 'Si votre téléviseur est ancien' },
-          { t: 'p', x: 'Un téléviseur de plus de dix ans n’a souvent pas de lecteur IPTV. Une clé Fire TV ou une box Android TV branchée en HDMI règle la question pour quelques dizaines d’euros, et fonctionne sur tous les téléviseurs récents ou non. Le guide pour [installer IPTV sur Firestick](/installation/installer-iptv-firestick/) montre le chemin le plus court.' },
+          { t: 'p', x: 'Un téléviseur de plus de dix ans n’a souvent pas de lecteur IPTV et ne figure pas parmi les appareils compatibles IPTV sans clé externe. Une clé Fire TV ou une box Android TV branchée en HDMI règle la question pour quelques dizaines d’euros, et fonctionne sur tous les téléviseurs récents ou non. Le [guide d’installation d’IPTV sur Firestick](/installation/installer-iptv-firestick/) montre le chemin le plus court.' },
           { t: 'h2', x: 'Combien d’appareils avec une formule ?' },
           { t: 'p', x: 'Vous pouvez installer le lecteur sur autant d’appareils que vous voulez : ce sont les lectures en même temps qui comptent. La [grille de prix](/tarifs/) indique les formules 1, 2 et 3 écrans.' },
         ],
@@ -149,7 +150,7 @@ export const pages = {
     ],
     cta: {
       title: 'Un doute sur votre modèle ?',
-      text: 'Envoyez-nous la référence de votre téléviseur ou de votre box : nous répondons avec le guide adapté.',
+      text: 'Un modèle absent des appareils compatibles IPTV ? Envoyez-nous la référence de votre téléviseur ou de votre box : nous répondons avec le guide adapté.',
       waText: 'Bonjour Osiris IPTV, voici la référence de mon appareil : ',
       waLabel: 'Envoyer mon modèle',
       href: '/installation/', hrefLabel: 'Ouvrir les guides',
@@ -179,7 +180,7 @@ export const pages = {
       {
         alt: true, narrow: true,
         blocks: [
-          { t: 'h2', x: 'Avant de commencer, quel type d’identifiants ?' },
+          { t: 'h2', x: 'Installer IPTV : quel type d’identifiants choisir ?' },
           {
             t: 'table', caption: 'Xtream Codes, lien M3U ou portail : le bon choix par usage',
             head: ['Type', 'Ce que vous saisissez', 'Avantage', 'Limite'],
@@ -195,16 +196,16 @@ export const pages = {
             items: [
               'Une connexion stable : comptez environ 8 Mbit/s par écran en Full HD.',
               'Vos identifiants : [demandez-les sur WhatsApp](wa:trial) avec votre appareil.',
-              'Un quart d’heure tranquille, et la télécommande à portée de main.',
+              'Un quart d’heure tranquille pour installer IPTV, et la télécommande à portée de main.',
             ],
           },
-          { t: 'p', x: 'Si une étape se passe mal, le [tableau des pannes courantes](/assistance/) trie les symptômes. Vous hésitez encore sur l’appareil ? Les [appareils compatibles](/appareils/) sont comparés avant achat.' },
+          { t: 'p', x: 'Si une étape se passe mal, voyez [quand l’IPTV ne fonctionne plus](/assistance/) : le tableau trie les symptômes. Vous hésitez encore sur l’appareil ? Les [appareils compatibles avec l’IPTV](/appareils/) sont comparés avant achat.' },
         ],
       },
     ],
     cta: {
       title: 'Besoin d’un guide pour un autre appareil ?',
-      text: 'Écrivez-nous le modèle : nous indiquons le lecteur qui convient et les étapes à suivre.',
+      text: 'Écrivez-nous le modèle : nous indiquons le lecteur qui convient et les étapes pour installer IPTV sur votre appareil.',
       waText: 'Bonjour Osiris IPTV, je voudrais de l’aide pour installer l’IPTV sur : ',
       waLabel: 'Demander de l’aide',
     },
@@ -212,14 +213,14 @@ export const pages = {
 
   assistance: {
     meta: 'support',
-    h1: 'IPTV qui ne fonctionne plus : écran noir, erreurs et liste vide',
+    h1: 'L’IPTV ne fonctionne plus : écran noir, erreurs et liste vide',
     lead: 'Quand l’IPTV ne fonctionne plus, la cause est le plus souvent dans l’appareil, la connexion ou la saisie des identifiants, rarement dans la chaîne elle-même. Ce tableau associe chaque symptôme à sa cause probable et à un remède à essayer dans l’ordre.',
     crumbs: [{ label: 'Accueil', href: '/' }, { label: 'Assistance', href: '/assistance/' }],
     sections: [
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Symptôme, cause probable et remède' },
+          { t: 'h2', x: 'Quand l’IPTV ne fonctionne plus : symptôme, cause et remède' },
           {
             t: 'table', caption: 'Tableau des pannes courantes',
             head: ['Symptôme', 'Cause probable', 'Remède à essayer'],
@@ -244,13 +245,13 @@ export const pages = {
               'Les étapes déjà essayées',
             ],
           },
-          { t: 'p', x: 'Avec ces quatre éléments, la première réponse est la bonne dans la plupart des cas. Si le problème technique persiste, le [remboursement sous 5 jours](/remboursement/) s’applique. Vous n’avez pas encore installé ? Voyez d’abord les [guides d’installation par appareil](/installation/).' },
+          { t: 'p', x: 'Avec ces quatre éléments, la première réponse est la bonne dans la plupart des cas, même quand l’IPTV ne fonctionne plus sur tous vos appareils. Si le problème technique persiste, le [remboursement sous 5 jours](/remboursement/) s’applique. Vous n’avez pas encore installé ? Voyez d’abord les [guides d’installation par appareil](/installation/).' },
         ],
       },
     ],
     cta: {
       title: 'Écrire à l’assistance',
-      text: 'Nous répondons sur WhatsApp à toute heure. Joignez la photo de l’écran et le modèle.',
+      text: 'Si votre IPTV ne fonctionne plus malgré ces remèdes, nous répondons sur WhatsApp à toute heure. Joignez la photo de l’écran et le modèle.',
       waText: 'Bonjour Osiris IPTV, j’ai un problème sur mon abonnement. Voici l’appareil, l’heure et ce que je vois : ',
       waLabel: 'Écrire à l’assistance',
     },
@@ -258,14 +259,14 @@ export const pages = {
 
   'essai-gratuit': {
     meta: 'freeTrial',
-    h1: 'Essai gratuit : testez l’IPTV sur votre propre écran avant de payer',
+    h1: 'Essai IPTV gratuit : testez sur votre propre écran avant de payer',
     lead: 'Un essai IPTV gratuit se demande par WhatsApp : indiquez votre appareil, nous envoyons des identifiants de test, et vous vérifiez les chaînes, la fluidité et le guide chez vous. Aucun paiement n’est demandé pour le test. Voici comment le mener pour qu’il vous apprenne vraiment quelque chose.',
     crumbs: [{ label: 'Accueil', href: '/' }, { label: 'Essai gratuit', href: '/essai-gratuit/' }],
     sections: [
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Comment demander l’essai' },
+          { t: 'h2', x: 'Comment demander votre essai IPTV gratuit' },
           {
             t: 'steps',
             items: [
@@ -287,13 +288,14 @@ export const pages = {
               ['Un deuxième écran', 'Lancez une autre chaîne en même temps', 'Les deux lisent, si votre formule le permet'],
             ],
           },
+          { t: 'p', x: 'Pendant l’essai, ouvrez aussi un film : la bibliothèque compte 200 000+ films et séries, et la liste 40 000+ chaînes, de quoi vérifier vos cinq chaînes essentielles.' },
           { t: 'p', x: 'Testez à l’heure où vous regardez d’habitude : le soir, quand le réseau de la maison est le plus sollicité. Quand le test vous convient, choisissez parmi les [formules de 3, 6 et 12 mois](/tarifs/).' },
         ],
       },
     ],
     cta: {
       title: 'Prêt à tester ?',
-      text: 'Un message suffit. Précisez le nombre d’écrans que vous voudriez, nous préparons le test.',
+      text: 'Un message suffit pour lancer votre essai IPTV gratuit. Précisez le nombre d’écrans que vous voudriez, nous préparons le test.',
       waText: 'Bonjour Osiris IPTV, je voudrais un essai gratuit. Mon appareil est : ; je regarde sur ce nombre d’écrans : ',
       waLabel: 'Demander l’essai',
     },
@@ -302,7 +304,7 @@ export const pages = {
   revendeur: {
     meta: 'reseller',
     h1: 'Revendeur IPTV : forfaits de crédits de 120 à 600',
-    lead: 'Osiris IPTV vend aux revendeurs IPTV des forfaits de 120 à 600 crédits ; le tarif revendeur vous est donné sur WhatsApp. Un crédit correspond à un mois de connexion pour un client sur un écran. Cette page explique le calcul, pour savoir quel forfait correspond à votre clientèle.',
+    lead: 'Pour devenir revendeur IPTV chez Osiris IPTV, vous achetez un forfait de 120 à 600 crédits ; le tarif revendeur vous est donné sur WhatsApp. Un crédit correspond à un mois de connexion pour un client sur un écran. Cette page explique le calcul, pour savoir quel forfait correspond à votre clientèle.',
     crumbs: [{ label: 'Accueil', href: '/' }, { label: 'Revendeur', href: '/revendeur/' }],
     sections: [
       {
@@ -320,8 +322,8 @@ export const pages = {
               ['10 clients, 12 mois, 1 écran', '10 × 12', '120'],
             ],
           },
-          { t: 'h2', x: 'Choisir un forfait' },
-          { t: 'p', x: 'Comptez vos clients et leurs durées moyennes : 120 crédits couvrent par exemple dix clients sur 12 mois. Le plus gros forfait (600 crédits) convient à une clientèle plus large. Écrivez-nous votre estimation : nous vous donnons le tarif revendeur et le délai de livraison.' },
+          { t: 'h2', x: 'Choisir un forfait de revendeur IPTV' },
+          { t: 'p', x: 'Comptez vos clients et leurs durées moyennes : 120 crédits couvrent par exemple dix clients sur 12 mois. Le plus gros forfait (600 crédits) convient à un revendeur IPTV qui sert une clientèle plus large. Écrivez-nous votre estimation : nous vous donnons le tarif revendeur et le délai de livraison.' },
           { t: 'note', x: 'Vos clients sont les vôtres : vous fixez vos prix et vous assurez le premier contact. Nous restons disponibles pour les questions techniques que vous nous transmettez.' },
           { t: 'p', x: 'Pour vos clients finaux, les [tarifs de 3 à 12 mois](/tarifs/) servent de repère. Avant d’engager un forfait, [testez le service](/essai-gratuit/) comme un client le ferait.' },
         ],
@@ -329,7 +331,7 @@ export const pages = {
     ],
     cta: {
       title: 'Le tarif revendeur',
-      text: 'Indiquez le forfait qui vous intéresse et le nombre de clients visé : nous vous envoyons le tarif.',
+      text: 'Revendeur IPTV, indiquez le forfait qui vous intéresse et le nombre de clients visé : nous vous envoyons le tarif.',
       waText: wa_reseller(),
       waLabel: 'Contactez-nous pour le tarif revendeur',
     },
@@ -345,12 +347,12 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Avant de commander' },
+          { t: 'h2', x: 'Questions fréquentes sur l’IPTV avant de commander' },
           {
             t: 'faq',
             items: [
-              { q: 'Combien coûte un abonnement ?', a: 'Pour un écran : 29,99 € les 3 mois, 44,99 € les 6 mois, 59,99 € les 12 mois, soit 5,00 € par mois. Deux et trois écrans ont leurs prix sur la [grille de prix](/tarifs/).' },
-              { q: 'Y a-t-il un essai gratuit ?', a: 'Oui, sur demande par WhatsApp. La démarche et la liste de contrôle sont dans l’[essai gratuit sur WhatsApp](/essai-gratuit/).' },
+              { q: 'Combien coûte un abonnement ?', a: 'Pour un écran : 29,99 € les 3 mois, 44,99 € les 6 mois, 59,99 € les 12 mois, soit 5,00 € par mois. Pour deux et trois écrans, voyez le [prix de l’abonnement IPTV](/tarifs/) selon la formule.' },
+              { q: 'Y a-t-il un essai gratuit ?', a: 'Oui, sur demande par WhatsApp. La démarche et la liste de contrôle sont dans l’[essai IPTV gratuit sur WhatsApp](/essai-gratuit/).' },
               { q: 'Quelle durée choisir ?', a: 'Trois mois pour tester en famille, douze mois pour le prix mensuel le plus bas. La formule 6 mois est un entre-deux.' },
               { q: 'Combien de chaînes et de films ?', a: 'Plus de 40 000 chaînes en direct et plus de 200 000 films et séries à la demande, détaillés dans la [liste des chaînes IPTV](/chaines/).' },
               { q: 'Faut-il écrire Osiris IPTV ou OsirisIPTV ?', a: 'Nous écrivons Osiris IPTV. OsirisIPTV et osirisiptv sont deux graphies fréquentes dans les recherches : elles mènent au même site.' },
@@ -370,7 +372,7 @@ export const pages = {
           {
             t: 'faq',
             items: [
-              { q: 'Que faire si une chaîne ne marche plus ?', a: 'Ouvrez trois autres chaînes. Si elles lisent, signalez la première à l’assistance. Sinon, consultez le [tableau des pannes courantes](/assistance/).' },
+              { q: 'Que faire si une chaîne ne marche plus ?', a: 'Ouvrez trois autres chaînes. Si elles lisent, signalez la première à l’assistance. Sinon, ouvrez la page [quand l’IPTV ne fonctionne plus](/assistance/).' },
               { q: 'Comment fonctionne le remboursement ?', a: 'Un problème technique qui persiste après l’aide de l’assistance ouvre droit à un remboursement sous 5 jours. Les cas et la démarche sont expliqués dans les [conditions du remboursement sous 5 jours](/remboursement/).' },
               { q: 'Peut-on revendre l’abonnement ?', a: 'Pas avec un abonnement particulier. Les revendeurs ont leurs propres [forfaits de crédits pour revendeur](/revendeur/).' },
             ],
@@ -380,7 +382,7 @@ export const pages = {
     ],
     cta: {
       title: 'Votre question n’est pas là ?',
-      text: 'Écrivez-nous sur WhatsApp : la réponse part avec le lien utile.',
+      text: 'Votre question ne figure pas dans ces questions fréquentes sur l’IPTV ? Écrivez-nous sur WhatsApp : la réponse part avec le lien utile.',
       waText: 'Bonjour Osiris IPTV, j’ai une question : ',
       waLabel: 'Poser ma question',
     },
@@ -396,9 +398,9 @@ export const pages = {
         narrow: true,
         blocks: [
           { t: 'h2', x: 'Ce que nous faisons' },
-          { t: 'p', x: 'Nous vendons un seul abonnement IPTV, en trois durées et trois nombres d’écrans, avec 40 000+ chaînes et 200 000+ films et séries. Notre idée est simple : un foyer qui additionne ses abonnements paie souvent plus qu’il ne pense, et voit les dates de renouvellement s’accumuler.' },
+          { t: 'p', x: 'Nous vendons [un seul abonnement IPTV](/), en trois durées et trois nombres d’écrans, avec 40 000+ chaînes et 200 000+ films et séries. Notre idée est simple : un foyer qui additionne ses abonnements paie souvent plus qu’il ne pense, et voit les dates de renouvellement s’accumuler.' },
           { t: 'h2', x: 'Qui répond aux messages' },
-          { t: 'p', x: 'L’équipe d’assistance répond sur WhatsApp, à toute heure. Il n’y a ni numéro surtaxé ni formulaire de ticket : le premier message suffit. Les [conseils du blog](/blog/) sont écrits par cette équipe et signés ainsi, sans nom inventé.' },
+          { t: 'p', x: 'L’équipe d’assistance répond sur WhatsApp, à toute heure. Il n’y a ni numéro surtaxé ni formulaire de ticket : le premier message suffit. Les [conseils sur l’abonnement IPTV](/blog/) du blog sont écrits par cette équipe et signés ainsi, sans nom inventé.' },
           { t: 'h2', x: 'Le nom du site' },
           { t: 'p', x: 'Le nom s’écrit Osiris IPTV. Dans les moteurs de recherche, il se tape aussi OsirisIPTV ou osirisiptv, et toutes ces graphies ouvrent le même site.' },
           { t: 'h2', x: 'Ce que nous promettons' },
@@ -406,7 +408,7 @@ export const pages = {
             t: 'ul',
             items: [
               'Des prix affichés en euros, sans option cachée.',
-              'Un essai gratuit avant tout paiement : [le détail de l’essai](/essai-gratuit/).',
+              'Un essai gratuit avant tout paiement : [le détail de l’essai IPTV gratuit](/essai-gratuit/).',
               'Un remboursement sous 5 jours si un problème technique persiste.',
               'Des réponses claires : ce qui est inclus se trouve dans [ce que contient chaque formule](/fonctionnalites/).',
             ],
@@ -445,7 +447,7 @@ export const pages = {
             ],
           },
           { t: 'h2', x: 'Où trouver la réponse sans attendre' },
-          { t: 'p', x: 'Beaucoup de questions ont une réponse écrite : les [questions fréquentes](/faq/) pour les prix et les écrans, le [tableau des pannes courantes](/assistance/) pour les erreurs. Pour une commande, passez par la [grille de prix](/tarifs/).' },
+          { t: 'p', x: 'Pour comprendre l’offre avant d’écrire, lisez [l’abonnement IPTV en bref](/). Beaucoup de questions ont une réponse écrite : les [réponses aux questions fréquentes sur l’IPTV](/faq/) pour les prix et les écrans, la page [quand l’IPTV ne fonctionne plus](/assistance/) pour les erreurs. Pour une commande, passez par la [grille de prix](/tarifs/).' },
           { t: 'p', x: 'Nous répondons dans l’ordre d’arrivée des messages. Pour accélérer, regroupez tout dans un seul message plutôt que d’en envoyer cinq.' },
         ],
       },

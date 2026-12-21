@@ -17,7 +17,7 @@ export const metadata = buildMetadata(meta.home);
 
 const faq = [
   { q: 'Combien coûte Osiris IPTV, et quel est le prix mensuel le plus bas ?', a: 'La formule d’entrée coûte 29,99 € pour 3 mois sur un écran. Le mois le moins cher revient à 5,00 € : c’est la formule 12 mois à 59,99 €. Toutes les durées et tous les nombres d’écrans sont sur la [grille de prix](/tarifs/).' },
-  { q: 'Puis-je essayer avant de payer ?', a: 'Oui, un essai gratuit est possible sur demande par WhatsApp. Indiquez votre appareil et vous recevez des identifiants de test. La page sur [l’essai gratuit en détail](/essai-gratuit/) dit quoi vérifier pendant le test.' },
+  { q: 'Puis-je essayer avant de payer ?', a: 'Oui, un essai gratuit est possible sur demande par WhatsApp. Indiquez votre appareil et vous recevez des identifiants de test. La page sur [l’essai IPTV gratuit en détail](/essai-gratuit/) dit quoi vérifier pendant le test.' },
   { q: 'Combien d’écrans peuvent regarder en même temps ?', a: 'Un, deux ou trois, selon la formule choisie. On compte les écrans qui lisent ensemble, pas les appareils où l’application est installée. Le calcul est expliqué dans les [tarifs selon le nombre d’écrans](/tarifs/).' },
   { q: 'Faut-il écrire Osiris IPTV, OsirisIPTV ou osirisiptv ?', a: 'Nous écrivons Osiris IPTV. Les graphies OsirisIPTV et osirisiptv se trouvent aussi dans les recherches et mènent toutes au même site.' },
   { q: 'Que faire si le service s’arrête sur mon appareil ?', a: 'Écrivez à l’assistance sur WhatsApp, à toute heure. Un remboursement sous 5 jours couvre les problèmes techniques qui persistent. Les causes les plus fréquentes passent en premier dans l’aide.' },
@@ -27,7 +27,7 @@ const steps = [
   { title: 'Faire le total', body: 'Tapez dans le calculateur ce que vous payez chaque mois pour la télévision et le streaming. Vous voyez le chiffre sur 12 mois à côté de 59,99 €.' },
   { title: 'Demander l’essai', body: 'Écrivez-nous votre appareil sur WhatsApp. Vous recevez des identifiants pour regarder sur votre propre écran, sans rien payer. [Demander un essai gratuit](wa:trial) prend une minute.' },
   { title: 'Choisir la durée et les écrans', body: 'Trois mois pour tester la formule en famille, douze mois pour le prix mensuel le plus bas. Deux écrans coûtent 1,6 fois le prix d’un écran, trois écrans deux fois.' },
-  { title: 'Installer sur chaque appareil', body: 'Vérifiez la liste des [appareils compatibles](/appareils/) avant de commander, puis suivez le guide du vôtre : un quart d’heure par téléviseur en général.' },
+  { title: 'Installer sur chaque appareil', body: 'Vérifiez la liste des [appareils compatibles IPTV](/appareils/) avant de commander, puis suivez le guide du vôtre : un quart d’heure par téléviseur en général.' },
 ];
 
 const replaces = [
@@ -39,8 +39,8 @@ const replaces = [
 
 const postCards = {
   'cout-abonnements-streaming-par-an': { title: 'Le vrai total de vos abonnements', body: 'Une feuille de calcul sur 12 mois, avec vos montants, pour savoir ce que la pile coûte vraiment.', link: 'Calculer le coût sur un an' },
-  'resilier-abonnement-tv-sans-rien-perdre': { title: 'Résilier sans rien perdre', body: 'Les dates, les enregistrements, les favoris et l’ordre des étapes pour changer sans trou dans les programmes.', link: 'Résilier dans le bon ordre' },
-  'frais-caches-abonnement-iptv': { title: 'Les frais qui ne se voient pas', body: 'Lecteur payant, renouvellement, écrans en plus : la liste de ce qu’il faut demander avant de payer.', link: 'Repérer les frais cachés' },
+  'resilier-abonnement-tv-sans-rien-perdre': { title: 'Résilier sans rien perdre', body: 'Les dates, les enregistrements, les favoris et l’ordre des étapes pour changer sans trou dans les programmes.', link: 'Résilier un abonnement TV' },
+  'frais-caches-abonnement-iptv': { title: 'Les frais qui ne se voient pas', body: 'Lecteur payant, renouvellement, écrans en plus : la liste de ce qu’il faut demander avant de payer.', link: 'Repérer les frais cachés d’un abonnement IPTV' },
 };
 
 export default function Home() {
@@ -104,7 +104,7 @@ export default function Home() {
 
       <Section alt>
         <SectionHead
-          title="Ce qu’un abonnement unique remplace, et ce qu’il ne remplace pas"
+          title="Ce qu’un abonnement IPTV remplace, et ce qu’il ne remplace pas"
           intro="Le regroupement n’a de sens que s’il couvre vos usages. Voici où il tient, et où il faut vérifier avant de résilier quoi que ce soit."
         />
         <Table
@@ -112,7 +112,7 @@ export default function Home() {
           head={['Votre dépense', 'Chez Osiris IPTV', 'À vérifier avant de résilier']}
           rows={replaces}
         />
-        <p>{rich('Pour compter le coût réel sur un an, lisez [le coût sur un an des abonnements cumulés](/blog/cout-abonnements-streaming-par-an/). Pour changer sans trou dans les programmes, suivez [comment résilier dans le bon ordre](/blog/resilier-abonnement-tv-sans-rien-perdre/).')}</p>
+        <p>{rich('Pour compter le coût réel sur un an, lisez [le coût des abonnements streaming sur un an](/blog/cout-abonnements-streaming-par-an/). Pour changer sans trou dans les programmes, suivez [comment résilier un abonnement TV dans le bon ordre](/blog/resilier-abonnement-tv-sans-rien-perdre/).')}</p>
       </Section>
 
       <Section>
@@ -151,7 +151,7 @@ export default function Home() {
         />
         <Steps items={steps} />
         <p className="os-after-cards">
-          {rich('Tous les systèmes sont décrits dans les [guides d’installation par appareil](/installation/), avec le nom exact des menus.')}
+          {rich('Tous les systèmes sont décrits dans les [guides pour installer IPTV par appareil](/installation/), avec le nom exact des menus.')}
         </p>
       </Section>
 
@@ -174,7 +174,7 @@ export default function Home() {
           <div>
             <h2>Questions fréquentes</h2>
             <Faq items={faq} />
-            <p className="os-after-cards">{rich('Retrouvez toutes les réponses dans les [questions fréquentes sur l’IPTV](/faq/), ou consultez le [tableau des pannes courantes](/assistance/).')}</p>
+            <p className="os-after-cards">{rich('Retrouvez toutes les réponses dans les [questions fréquentes sur l’IPTV](/faq/), ou consultez la page [quand l’IPTV ne fonctionne plus](/assistance/).')}</p>
           </div>
         </div>
       </Section>
@@ -190,12 +190,12 @@ export default function Home() {
             </article>
           ))}
         </div>
-        <p className="os-after-cards">{rich('Les trois guides sont réunis dans les [conseils du blog](/blog/).')}</p>
+        <p className="os-after-cards">{rich('Les trois guides sont réunis dans les [conseils du blog sur l’abonnement IPTV](/blog/).')}</p>
       </Section>
 
       <CtaBand
         title="Essayez sur votre propre canapé"
-        text="Demandez l’essai gratuit sur WhatsApp, ou découvrez [l’équipe d’assistance Osiris IPTV](/a-propos/) et les [forfaits de crédits pour revendeur](/revendeur/). Pour une panne, voyez la [page de contact](/contact/)."
+        text="Demandez l’essai gratuit sur WhatsApp : votre abonnement IPTV se juge sur votre propre écran, pas sur une brochure. Découvrez aussi [l’équipe d’assistance Osiris IPTV](/a-propos/) et les [forfaits de crédits pour revendeur IPTV](/revendeur/). Pour une panne, voyez la [page de contact](/contact/)."
         waText={wa.trial}
         waLabel="Essayer gratuitement"
       />

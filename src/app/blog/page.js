@@ -45,10 +45,11 @@ export default function BlogIndex() {
             </article>
           ))}
         </div>
+        <p className="os-after-cards">Ces conseils sur l’abonnement IPTV se complètent : l’inventaire dit combien vous payez, la résiliation dit comment changer, et la liste des frais dit quoi demander. Lisez-les dans cet ordre.</p>
       </Section>
       <CtaBand
-        title="Une question que les guides ne traitent pas ?"
-        text="Écrivez-nous sur WhatsApp, ou ouvrez les étapes d’installation de votre appareil."
+        title="Des conseils sur l’abonnement IPTV qui manquent ?"
+        text="Écrivez-nous sur WhatsApp si des conseils sur l’abonnement IPTV manquent à ces guides, ou ouvrez les étapes d’installation de votre appareil."
         waText="Bonjour Osiris IPTV, j’ai une question : "
         waLabel="Écrire à l’assistance"
         href="/installation/"

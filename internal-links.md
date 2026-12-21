@@ -167,3 +167,31 @@ Généré à partir du HTML construit (liens contextuels : dans le contenu princ
 | /tarifs/ | Essayer d’abord | /essai-gratuit/ |
 | /_not-found/ | Retour à Osiris IPTV | / |
 | /_not-found/ | Voir la grille de prix | /tarifs/ |
+
+## Dec 21 2026 : ancres avec le mot-clé principal ou une variante (FOCUS-KEYWORD-RULES.md)
+
+Ajouts et reformulations, tous dans le contenu principal. Au plus une ancre identique au mot-clé par cible ; les autres sont des variantes plus longues.
+
+| Source | Anchor | Target |
+|---|---|---|
+| /a-propos/ | un seul abonnement IPTV | / |
+| /contact/ | l’abonnement IPTV en bref | / |
+| /faq/ | prix de l’abonnement IPTV | /tarifs/ |
+| /blog/frais-caches-abonnement-iptv/ | appareils compatibles avec l’IPTV | /appareils/ |
+| /installation/ | appareils compatibles avec l’IPTV | /appareils/ |
+| /faq/ | quand l’IPTV ne fonctionne plus | /assistance/ |
+| /installation/ | quand l’IPTV ne fonctionne plus | /assistance/ |
+| /contact/ | quand l’IPTV ne fonctionne plus | /assistance/ |
+| /chaines/ | essai IPTV gratuit | /essai-gratuit/ |
+| /faq/ | essai IPTV gratuit sur WhatsApp | /essai-gratuit/ |
+| /a-propos/ | le détail de l’essai IPTV gratuit | /essai-gratuit/ |
+| /contact/ | réponses aux questions fréquentes sur l’IPTV | /faq/ |
+| /a-propos/ | conseils sur l’abonnement IPTV | /blog/ |
+| / (accueil) | conseils du blog sur l’abonnement IPTV | /blog/ |
+| /blog/resilier-abonnement-tv-sans-rien-perdre/ et / | résilier un abonnement TV dans le bon ordre | /blog/resilier-abonnement-tv-sans-rien-perdre/ |
+| / et /tarifs/ | le coût des abonnements streaming sur un an | /blog/cout-abonnements-streaming-par-an/ |
+| /fonctionnalites/ | frais cachés d’un abonnement IPTV | /blog/frais-caches-abonnement-iptv/ |
+| /tarifs/ | les frais cachés d’un abonnement IPTV à vérifier avant de payer | /blog/frais-caches-abonnement-iptv/ |
+| /appareils/ | installer IPTV sur <appareil> (une fois par guide) | /installation/installer-iptv-<appareil>/ |
+| /installation/ | installation d’IPTV sur <appareil> | chaque guide |
+| guides (related) | le guide pour installer IPTV sur <appareil> / installer IPTV sur <appareil> avec <détail> | guides voisins |

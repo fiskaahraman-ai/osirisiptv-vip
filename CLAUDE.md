@@ -49,3 +49,10 @@
 - Choice: 2 écrans = 1,6 x the 1-écran price, 3 écrans = 2 x (was x1,8 / x3). 12 mois: 59,99 / 95,98 / 119,98 €; 6 mois: 44,99 / 71,98 / 89,98 €; 3 mois: 29,99 / 47,98 / 59,98 €.
 - Why: published French seller prices (Dec 21 2026, 5-7 sellers): 12 months 3 screens median 99,99 € (80-140 €), median factors x1,61 and x2,15. The old x3 (179,97 €) was far above the market. Owner's rule: 3 screens may not cost less than 2 x one screen (119,98 €), so x2 is the lowest allowed and stays within the market range.
 - Revendeur: no French seller publishes clear euro reseller prices, so the page shows the credit packs (120 to 600) only, with the WhatsApp button "Contactez-nous pour le tarif revendeur". The 399-1 999 € figures written by the builder were removed (invented).
+
+## Dec 21 2026 focus keyword fix (FOCUS-KEYWORD-RULES.md, main session request)
+- Title pattern (MARKETING-DNA §6): focus keyword first, then a euro or savings hook or the page's true promise, then " – Osiris IPTV" at the end (en dash). Every number in a title, H1 or meta is in the page body (SEO-SPEC §3b.7).
+- Keywords rewritten in natural French (keyword-map.md): /tarifs/ "prix de l’abonnement IPTV", /faq/ "questions fréquentes sur l’IPTV", /blog/ "conseils sur l’abonnement IPTV", the three posts "coût des abonnements streaming", "résilier un abonnement TV", "frais cachés d’un abonnement IPTV".
+- Placements: keyword in H1, first 100 words, one H2, closing section and meta on every page; hero alt of / mentions the abonnement IPTV; /tarifs/ got a small cinema photo (tuile-2) at the top so its first image alt carries the keyword. Guides: new fields stepsH2, captionKw and closing in guides.js (one H2, table caption and closing sentence per device, each with its own wording).
+- Anchors: at most one anchor equal to the keyword per target, the others are longer variants (internal-links.md, last section). Hub links read "installation d’IPTV sur <appareil>".
+- Gate: qa-check, design-check, seo-review (no flags), fingerprint, sitemap OK; Lighthouse home perf 99 / SEO 100 / a11y 100. BEFORE-AFTER.md lists every title and H1 before and after. Not pushed.

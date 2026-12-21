@@ -1,15 +1,15 @@
 // Article 2 : changer d'abonnement TV sans trou dans les programmes.
 export const postResilier = {
   slug: 'resilier-abonnement-tv-sans-rien-perdre',
-  title: 'Osiris IPTV : résilier un abonnement TV sans rien perdre',
+  title: 'Résilier un abonnement TV sans rien perdre – Osiris IPTV',
   h1: 'Résilier un abonnement TV sans rien perdre : l’ordre des étapes',
   description: 'Osiris IPTV détaille comment résilier un abonnement TV sans trou dans les programmes : dates, matériel à rendre, enregistrements, favoris, ordre des étapes.',
   published: '2026-12-21',
   updated: '2026-12-21',
-  keyword: 'résilier abonnement TV',
+  keyword: 'résilier un abonnement TV',
   lead: 'Pour résilier un abonnement TV sans rien perdre, il faut d’abord tester le remplacement, noter les dates de fin, sauvegarder ce qui compte (enregistrements, favoris, listes) et résilier en dernier. Cet ordre évite le trou dans les programmes et les regrets. Voici les étapes, avec un calendrier simple à suivre.',
   blocks: [
-    { t: 'h2', x: 'La réponse courte : tester, noter, sauvegarder, puis résilier' },
+    { t: 'h2', x: 'Résilier un abonnement TV en quatre temps : tester, noter, sauvegarder, résilier' },
     { t: 'p', x: 'On résilie en dernier, jamais en premier. Beaucoup de foyers font l’inverse : ils coupent un service un soir d’agacement, puis s’aperçoivent le week-end suivant qu’une chaîne ou une série leur manque. Quatre étapes dans le bon ordre suffisent à l’éviter : tester le remplaçant, relever les dates, sauvegarder, puis résilier.' },
     { t: 'note', x: 'Cet article ne remplace pas la lecture de votre contrat. Les conditions de préavis et d’engagement varient d’un opérateur à l’autre : vérifiez les vôtres dans l’espace client ou sur votre dernière facture.' },
 
@@ -94,5 +94,6 @@ export const postResilier = {
       { q: 'Combien de temps dure un chevauchement raisonnable ?', a: 'Un cycle de facturation suffit en général : vous testez le nouveau en conditions réelles, puis vous coupez l’ancien à sa date.' },
       { q: 'Faut-il tout résilier d’un coup ?', a: 'Non. Commencez par le service le moins regardé, puis réévaluez après un mois.' },
     ] },
+    { t: 'p', x: 'Pour résilier un abonnement TV sans rien perdre, retenez l’ordre : tester d’abord, noter les dates, sauvegarder, résilier en dernier.' },
   ],
 };
