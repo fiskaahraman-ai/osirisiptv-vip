@@ -34,7 +34,7 @@ export default function PricingPage() {
         lead="Chez Osiris IPTV, le prix de l’abonnement IPTV commence à 29,99 € pour 3 mois sur un écran et descend à 5,00 € par mois sur 12 mois. Toutes les formules ont les mêmes 40 000+ chaînes et 200 000+ films et séries en 4K ; seuls la durée et le nombre d’écrans changent. Les prix sont en euros."
       />
       <Section>
-        <SectionHead title="Combien d’écrans lisent en même temps chez vous ?" intro="Changez le nombre d’écrans au-dessus des cartes et les prix se mettent à jour. Deux écrans coûtent deux fois le prix d’un écran moins 10 % ; trois écrans coûtent trois fois le prix d’un écran." />
+        <SectionHead title="Combien d’écrans lisent en même temps chez vous ?" intro="Changez le nombre d’écrans au-dessus des cartes et les prix se mettent à jour. Deux écrans coûtent 1,6 fois le prix d’un écran ; trois écrans coûtent deux fois le prix d’un écran." />
         <PricingCards idPrefix="formules" />
       </Section>
       <Section alt id="calculateur">

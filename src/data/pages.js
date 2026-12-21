@@ -302,7 +302,7 @@ export const pages = {
   revendeur: {
     meta: 'reseller',
     h1: 'Revendeur IPTV : forfaits de crédits de 120 à 600',
-    lead: 'Osiris IPTV vend aux revendeurs IPTV des forfaits de crédits de 120 à 600, de 399 € à 1 999 €. Un crédit correspond à un mois de connexion pour un client sur un écran. Cette page explique le calcul, pour savoir quel forfait correspond à votre clientèle.',
+    lead: 'Osiris IPTV vend aux revendeurs IPTV des forfaits de 120 à 600 crédits ; le tarif revendeur vous est donné sur WhatsApp. Un crédit correspond à un mois de connexion pour un client sur un écran. Cette page explique le calcul, pour savoir quel forfait correspond à votre clientèle.',
     crumbs: [{ label: 'Accueil', href: '/' }, { label: 'Revendeur', href: '/revendeur/' }],
     sections: [
       {
@@ -321,17 +321,17 @@ export const pages = {
             ],
           },
           { t: 'h2', x: 'Choisir un forfait' },
-          { t: 'p', x: 'Comptez vos clients et leurs durées moyennes : 120 crédits couvrent par exemple dix clients sur 12 mois. Le plus gros forfait (600 crédits) convient à une clientèle plus large. Écrivez-nous votre estimation : nous confirmons le prix et la livraison.' },
+          { t: 'p', x: 'Comptez vos clients et leurs durées moyennes : 120 crédits couvrent par exemple dix clients sur 12 mois. Le plus gros forfait (600 crédits) convient à une clientèle plus large. Écrivez-nous votre estimation : nous vous donnons le tarif revendeur et le délai de livraison.' },
           { t: 'note', x: 'Vos clients sont les vôtres : vous fixez vos prix et vous assurez le premier contact. Nous restons disponibles pour les questions techniques que vous nous transmettez.' },
           { t: 'p', x: 'Pour vos clients finaux, les [tarifs de 3 à 12 mois](/tarifs/) servent de repère. Avant d’engager un forfait, [testez le service](/essai-gratuit/) comme un client le ferait.' },
         ],
       },
     ],
     cta: {
-      title: 'Parler d’un forfait',
-      text: 'Donnez le nombre de clients visé et la durée moyenne : nous calculons avec vous.',
+      title: 'Le tarif revendeur',
+      text: 'Indiquez le forfait qui vous intéresse et le nombre de clients visé : nous vous envoyons le tarif.',
       waText: wa_reseller(),
-      waLabel: 'Demander un forfait',
+      waLabel: 'Contactez-nous pour le tarif revendeur',
     },
   },
 
@@ -558,5 +558,5 @@ export const pages = {
 };
 
 function wa_reseller() {
-  return 'Bonjour Osiris IPTV, les forfaits de crédits pour revendeur m’intéressent. Je pense avoir ce nombre de clients : ';
+  return 'Bonjour Osiris IPTV, je voudrais le tarif revendeur. Forfait qui m’intéresse (120 à 600 crédits) : ';
 }

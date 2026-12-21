@@ -26,7 +26,7 @@ const faq = [
 const steps = [
   { title: 'Faire le total', body: 'Tapez dans le calculateur ce que vous payez chaque mois pour la télévision et le streaming. Vous voyez le chiffre sur 12 mois à côté de 59,99 €.' },
   { title: 'Demander l’essai', body: 'Écrivez-nous votre appareil sur WhatsApp. Vous recevez des identifiants pour regarder sur votre propre écran, sans rien payer. [Demander un essai gratuit](wa:trial) prend une minute.' },
-  { title: 'Choisir la durée et les écrans', body: 'Trois mois pour tester la formule en famille, douze mois pour le prix mensuel le plus bas. Deux écrans coûtent 10 % de moins que deux fois un écran.' },
+  { title: 'Choisir la durée et les écrans', body: 'Trois mois pour tester la formule en famille, douze mois pour le prix mensuel le plus bas. Deux écrans coûtent 1,6 fois le prix d’un écran, trois écrans deux fois.' },
   { title: 'Installer sur chaque appareil', body: 'Vérifiez la liste des [appareils compatibles](/appareils/) avant de commander, puis suivez le guide du vôtre : un quart d’heure par téléviseur en général.' },
 ];
 

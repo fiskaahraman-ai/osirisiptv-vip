@@ -71,7 +71,7 @@ export const postCout = {
 
     { t: 'h2', x: 'Un foyer à plusieurs écrans paie souvent plus qu’il ne croit' },
     { t: 'p', x: 'Le tableau compte des services, pas des personnes. Or, dans un foyer de quatre personnes, deux services sur trois ont leur propre profil ou leur propre formule : une formule « plusieurs écrans » coûte plus cher qu’une formule solo, et l’écart est invisible tant qu’on ne le lit pas sur la facture. Notez dans une colonne supplémentaire le nombre d’écrans que chaque service permet de faire lire en même temps, et celui que vous utilisez vraiment un soir ordinaire.' },
-    { t: 'p', x: 'Cette colonne change souvent la décision. Une formule à quatre écrans dont vous n’utilisez que deux est un excédent ; deux formules à un écran qui se chevauchent le samedi soir sont un manque. Le bon calcul compare ce que vous payez au nombre d’écrans qui lisent ensemble, pas au nombre de téléviseurs. Chez Osiris IPTV, la formule se choisit exactement de cette façon : un, deux ou trois écrans en simultané, avec 10 % de remise pour deux.' },
+    { t: 'p', x: 'Cette colonne change souvent la décision. Une formule à quatre écrans dont vous n’utilisez que deux est un excédent ; deux formules à un écran qui se chevauchent le samedi soir sont un manque. Le bon calcul compare ce que vous payez au nombre d’écrans qui lisent ensemble, pas au nombre de téléviseurs. Chez Osiris IPTV, la formule se choisit exactement de cette façon : un, deux ou trois écrans en simultané ; deux écrans coûtent 1,6 fois le prix d’un écran et trois écrans deux fois.' },
     { t: 'h2', x: 'Que faire du résultat dès ce soir' },
     { t: 'ol', items: [
       'Gardez le tableau : il vous servira à la prochaine date de renouvellement.',

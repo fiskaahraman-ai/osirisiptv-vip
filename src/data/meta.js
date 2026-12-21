@@ -39,8 +39,8 @@ export const meta = {
   },
   reseller: {
     path: '/revendeur/', updated: D,
-    title: 'Osiris IPTV : revendeur IPTV, forfaits de crédits dès 399 €',
-    description: 'Osiris IPTV fournit aux revendeurs IPTV des forfaits de 120 à 600 crédits, de 399 € à 1 999 € : un crédit vaut un mois pour un client sur un écran.',
+    title: 'Osiris IPTV : revendeur IPTV, forfaits de 120 à 600 crédits',
+    description: 'Osiris IPTV propose aux revendeurs IPTV des forfaits de 120 à 600 crédits : un crédit vaut un mois pour un client sur un écran. Tarif revendeur sur WhatsApp.',
   },
   support: {
     path: '/assistance/', updated: D,

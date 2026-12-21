@@ -27,7 +27,7 @@ export const postFrais = {
 
     { t: 'h2', x: 'Les écrans : payer pour le nombre qui lit ensemble' },
     { t: 'p', x: 'Un abonnement se calcule par écran qui lit en même temps. Une formule trop petite vous oblige à choisir qui regarde ce soir ; une formule trop grande vous fait payer des écrans qui ne servent jamais. Pour choisir, comptez les écrans qui lisent ensemble un soir ordinaire, pas les téléviseurs que vous possédez.' },
-    { t: 'p', x: 'Chez Osiris IPTV, deux écrans coûtent 10 % de moins que deux fois un écran. La [grille de prix](/tarifs/) affiche chaque combinaison, par exemple 107,98 € pour deux écrans sur 12 mois, soit 9,00 € par mois.' },
+    { t: 'p', x: 'Chez Osiris IPTV, deux écrans coûtent 1,6 fois le prix d’un écran, soit 20 % de moins que deux formules séparées, et trois écrans deux fois le prix d’un écran. La [grille de prix](/tarifs/) affiche chaque combinaison, par exemple 95,98 € pour deux écrans sur 12 mois, soit 8,00 € par mois.' },
 
     { t: 'h2', x: 'La durée : le prix par mois n’est pas le prix à payer' },
     { t: 'p', x: 'Une formule longue affiche un prix mensuel plus bas, mais vous payez tout d’avance. Avant de choisir douze mois, posez-vous une question simple : êtes-vous sûr du service ? C’est le rôle de l’essai. Pour un foyer qui n’a pas encore testé, trois mois à 29,99 € restent une façon raisonnable de commencer.' },

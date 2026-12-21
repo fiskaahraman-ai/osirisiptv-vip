@@ -41,7 +41,8 @@ export default function PricingCards({ idPrefix = 'formules', defaultScreens = 1
             const price = p.prices[screens];
             const full = base3(screens) * (p.months / 3);
             const saving = p.months === 3 ? 0 : Math.round((1 - price / full) * 100);
-            const discountSave = screens === 2 ? p.prices[1] * 2 - price : 0;
+            const discountSave = screens > 1 ? p.prices[1] * screens - price : 0;
+            const discountPct = discountSave > 0 ? Math.round((discountSave / (p.prices[1] * screens)) * 100) : 0;
             const msg = `Bonjour Osiris IPTV, je voudrais la formule ${p.months} mois pour ${screens} ${word(screens)} (${fmt(price)}).`;
             return (
               <article key={p.id} className={`os-plan${p.recommended ? ' os-pick' : ''}`}>
@@ -53,7 +54,7 @@ export default function PricingCards({ idPrefix = 'formules', defaultScreens = 1
                 <p className="os-plan-month">soit {perMonth(price, p.months)} par mois</p>
                 <p className="os-plan-note">
                   {saving > 0 ? `${saving} % de moins que la formule 3 mois, à durée égale` : 'Durée la plus courte, mêmes chaînes'}
-                  {discountSave > 0 ? `. Remise de 10 % pour 2 écrans : ${fmt(discountSave)} économisés` : ''}
+                  {discountSave > 0 ? `. ${discountPct} % de moins que ${screens} formules à un écran : ${fmt(discountSave)} économisés` : ''}
                 </p>
                 <ul className="os-plan-list">
                   <li><IconCheck width={18} height={18} />{screens} {word(screens)} en simultané</li>
