@@ -1,0 +1,124 @@
+{
+ "foyer": {
+  "hero": true,
+  "widths": [
+   1280,
+   1600,
+   1920,
+   2400,
+   3000
+  ],
+  "width": 3000,
+  "height": 1455,
+  "phone": {
+   "widths": [
+    480,
+    640,
+    828,
+    1080
+   ],
+   "width": 1080,
+   "height": 720
+  }
+ },
+ "tuile-1": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ },
+ "tuile-2": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ },
+ "tuile-3": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ },
+ "tuile-4": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ },
+ "tuile-5": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ },
+ "tuile-6": {
+  "widths": [
+   320
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 320,
+  "height": 480
+ },
+ "tuile-7": {
+  "widths": [
+   320
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 320,
+  "height": 480
+ },
+ "tuile-8": {
+  "widths": [
+   320,
+   480,
+   640
+  ],
+  "ratio": [
+   2,
+   3
+  ],
+  "width": 640,
+  "height": 960
+ }
+}
