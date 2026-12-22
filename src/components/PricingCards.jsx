@@ -2,7 +2,7 @@
 import { Fragment, ViewTransition, startTransition, useState } from 'react';
 import { activePlans, screenOptions, fmt, perMonth, planName, included } from '@/config/pricing';
 import { waLink } from '@/config/site';
-import { IconCheck, IconChat } from './Icons';
+import { IconCheck } from './Icons';
 
 // Le sélecteur 1/2/3 écrans change la clé des cartes dans un <ViewTransition> React : les prix se fondent
 // là où le navigateur gère les transitions de vue, et se remplacent simplement ailleurs.
@@ -62,9 +62,7 @@ export default function PricingCards({ idPrefix = 'formules', defaultScreens = 1
                     <li key={t}><IconCheck width={18} height={18} />{t}</li>
                   ))}
                 </ul>
-                <a className="os-btn os-btn--wa" href={waLink(msg)} target="_blank" rel="noopener noreferrer">
-                  <IconChat width={20} height={20} /> Commander {p.months} mois
-                </a>
+                <a className={p.recommended ? 'os-btn os-btn--wa' : 'os-btn os-btn--ghost'} href={waLink(msg)} target="_blank" rel="noopener noreferrer" aria-label={`Commencer avec la formule ${p.months} mois`}>Commencer</a>
               </article>
             );
           })}
